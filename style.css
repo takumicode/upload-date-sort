@@ -1,0 +1,32 @@
+#yt-upload-date-sort-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  margin: 0 8px;
+  border: 1px solid #065fd4;
+  border-radius: 18px;
+  background: transparent;
+  color: #065fd4;
+  font-size: 14px;
+  font-family: "Roboto", "Arial", sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+#yt-upload-date-sort-btn:hover {
+  background: #065fd4;
+  color: #fff;
+}
+
+#yt-upload-date-sort-btn.active {
+  background: #065fd4;
+  color: #fff;
+}
+
+#yt-upload-date-sort-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
